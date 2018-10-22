@@ -1,6 +1,4 @@
-# Background scripts
-
-These scripts listen to chrome events to update achievement progress.
+Background scripts listen to chrome events to update achievement progress.
 
 These modules have been implemented:
 - [achievement](#module-achievement)
@@ -82,7 +80,7 @@ Track the last time the achievement is progressed. This plugin provides these co
 ## Module condition
 
 A condition is a function which returns `true`/`false`. There are some helpers to make combinations of conditions:
-- `pass(condition)`: returns `true` if the condition returns `true. Do nothing helpful, exists because of `fail` exists
+- `pass(condition)`: returns `true` if the condition returns `true`. Do nothing helpful, exists because of `fail` exists
 - `pass.any(...conditions)`: returns `true` if any condition returns `true`
 - `pass.all(...conditions)`: returns `true` if all conditions returns `true`
 - `fail(condition)`: returns `true` if the condition returns `false`
