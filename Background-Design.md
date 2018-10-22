@@ -70,12 +70,14 @@ A plugin adds and tracks more information for achievements. Plugins usually prov
 
 ### 1. lastDoneTime
 
-Track the last time the achievement is progressed. This plugin provides these conditions: (a = achievement)
+Track the last time the achievement is progressed. This plugin provides these conditions: 
 - `oncePerDay(a)`: The achievement should be progressed once a day
-- `consecutiveDay(a)`: The timestamp the achievement progresses should be on consecutive days
-- `betweenTime(t1, t2)(a)`: The time the achievement progresses should be between t1 and t2
-- `afterTime(t)(a)`: The time the achievement progresses should be after t
-- `beforeTime(t)(a)`: The time the achievement progresses should be before t
+- `consecutiveDay(a)`: The times the achievement progresses should be on consecutive days
+- `betweenTime(t1, t2)(a)`: The time the achievement progresses should be between `t1` and `t2`
+- `afterTime(t)(a)`: The time the achievement progresses should be after `t`
+- `beforeTime(t)(a)`: The time the achievement progresses should be before `t`
+
+*Note: a = achievement*
 
 ## Module condition
 
