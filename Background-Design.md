@@ -46,7 +46,7 @@ There is also an argument named `hidden` which is a boolean (default `false`) in
  - `afterReset(callback)`: Register callback to call after reseting achievement
  - `subscribe({ trigger, condition, type })`: Listen to [trigger](#module-trigger)/events. `type` can be `PROGRESS` or `RESET` corresponding to what action should be taken when the trigger happens and the [condition](#module-condition) (which is a bool-return func) is met.
  - `unsubscribe({ trigger, type })`: Remove the associated callback for the `trigger` and `type`
- - `unsubscribeAll()`: Stop listening to all register triggers
+ - `unsubscribeAll()`: Stop listening to all registered triggers
  - `with({ trigger, condition, type })`: `subscribe` alias
 
 ### Function achieve
