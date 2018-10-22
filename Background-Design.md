@@ -57,7 +57,7 @@ Returns a list of default achievements for users.
 
 ## Module trigger
 
-Triggers include all chrome events and combinations of these. All triggers must have methods `addListener` and `removeListener` to register and unregister callbacks. There are 4 helpers to create trigger combination:
+Triggers consist of all chrome events and combinations of these. All triggers must have methods `addListener` and `removeListener` to register and unregister callbacks. There are 4 helpers to create trigger combination:
 
 - `any(...triggers)`: Callback is called when any of these triggers occurs
 - `all(...triggers)`: Callback is called only when all of these triggers occur at least once
