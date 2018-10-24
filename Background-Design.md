@@ -28,7 +28,6 @@ There is also an argument named `hidden` which is a boolean (default `false`) in
  - `description`: Long description which describe how this achievement should be earned
  - `goals`: List of goals to reach
  - `goal`: Current goal
- - `goalReached`: Which goals have been reached
  - `done`: Current progress. Current goal changes if `done >= goal`
  - `earned`: Is the achievement completed
  - `step`: Current step
